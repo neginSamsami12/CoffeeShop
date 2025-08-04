@@ -1,0 +1,112 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "productCategoryId": 1,
+            "price": 3.5,
+            "title": "Classic Espresso",
+            "description": "Rich and bold espresso shot.",
+            "image": "https://sumatocoffee.com/cdn/shop/articles/espresso.png?v=1718370919&width=640",
+            "count": 15
+        },
+        {
+            "id": "2",
+            "productCategoryId": 3,
+            "price": 3.0,
+            "title": "Green Tea",
+            "description": "Freshly brewed green tea.",
+            "image": "https://static.trotcdn.com/images/art/tc-054.jpg",
+            "count": 14
+        },
+        {
+            "id": "3",
+            "productCategoryId": 2,
+            "price": 5.0,
+            "title": "Vanilla Latte",
+            "description": "Creamy latte with a hint of vanilla.",
+            "image": "https://cdn.loveandlemons.com/wp-content/uploads/2025/01/chai-latte.jpg",
+            "count": 10
+        },
+        {
+            "id": "4",
+            "productCategoryId": 2,
+            "price": 5.5,
+            "title": "Caramel Latte",
+            "description": "Smooth latte with caramel drizzle.",
+            "image": "https://www.chilitochoc.com/wp-content/uploads/2022/12/homemade-caramel-latte-ft.jpg",
+            "count": 8
+        },
+        {
+            "id": "5",
+            "productCategoryId": 2,
+            "price": 5.2,
+            "title": "Hazelnut Latte",
+            "description": "Nutty and sweet hazelnut latte.",
+            "image": "https://thehealthfulideas.com/wp-content/uploads/2023/05/Iced-Hazelnut-Latte-SQUARE.jpg",
+            "count": 9
+        },
+        {
+            "id": "6",
+            "productCategoryId": 1,
+            "price": 4.0,
+            "title": "Double Espresso",
+            "description": "A double shot of intense espresso.",
+            "image": "https://lemongrassdeli.com/cdn/shop/products/Espresso_SQ_0dbe9837-380c-4504-9d5a-741440803119.jpg?v=1586498076",
+            "count": 12
+        },
+        {
+            "id": "7",
+            "productCategoryId": 3,
+            "price": 4.0,
+            "title": "Matcha Latte",
+            "description": "Creamy matcha green tea latte.",
+            "image": "https://milkandpop.com/wp-content/uploads/2023/04/matcha-coffee-1.jpg",
+            "count": 7
+        },
+        {
+            "id": "8",
+            "productCategoryId": 3,
+            "price": 3.5,
+            "title": "Chai Tea",
+            "description": "Spiced Indian chai with milk.",
+            "image": "https://cdn.loveandlemons.com/wp-content/uploads/2025/01/chai-latte.jpg",
+            "count": 11
+        },
+        {
+            "id": "9",
+            "productCategoryId": 4,
+            "price": 2.5,
+            "title": "Croissant",
+            "description": "Buttery and flaky croissant.",
+            "image": "https://emilylaurae.com/wp-content/uploads/2024/10/almond-croissants-thumbnail.jpg",
+            "count": 20
+        },
+        {
+            "id": "10",
+            "productCategoryId": 4,
+            "price": 3.0,
+            "title": "Blueberry Muffin",
+            "description": "Soft muffin with fresh blueberries.",
+            "image": "https://askthefoodgeek.com/wp-content/uploads/2020/04/best-blueberry-muffin-recipe-department-store-cooksillustrated-1.jpg",
+            "count": 15
+        },
+        {
+            "id": "11",
+            "productCategoryId": 4,
+            "price": 5,
+            "title": "Pain aux Raisins",
+            "description": " A spiral pastry with custard and raisins.",
+            "image": "https://megafoodstunter.nl/wp-content/uploads/2022/05/rozijnen.jpg",
+            "count": 13
+        },
+        {
+            "id": "12",
+            "productCategoryId": 4,
+            "price": 3.5,
+            "title": "Danish Pastry",
+            "description": "Flaky,  pastry with fruit or custard .",
+            "image": "https://www.thecountrycook.net/wp-content/uploads/2021/06/thumbnail-Strawberry-Cheese-Danish.jpg",
+            "count": 6
+        }
+    ]
+}
